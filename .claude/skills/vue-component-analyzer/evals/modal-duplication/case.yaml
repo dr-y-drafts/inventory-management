@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: modal-duplication
+expected_outcome: |
+  A report that quantifies the duplicated modal shell (markup + CSS) across the modal components, proposes a shared base modal component with a concrete API (props/slots/emits), covers duplicated helpers such as formatDate, notes where copies differ, and offers to apply without editing files.

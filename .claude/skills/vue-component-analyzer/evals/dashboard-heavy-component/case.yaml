@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: dashboard-heavy-component
+expected_outcome: |
+  A ranked report on client/src/views/Dashboard.vue with file:line evidence: real performance issues (e.g. useI18n() called inside formatDate), concrete extraction candidates (named child components/composables with line ranges), the missing PurchaseOrderModal import flagged as a bug, and an offer to apply changes without having edited any files.
