@@ -6,6 +6,7 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '補充発注',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
   },
@@ -112,6 +113,11 @@ export default {
     onTimeDelivery: '定時配達',
     itemsCount: '{count}件',
     quantity: '数量',
+    submittedOrders: '発注済みの注文',
+    submittedOrdersNote: '補充発注タブから行われた発注です。フィルターは適用されません。',
+    noSubmittedOrders: '補充発注はまだありません。',
+    goToRestocking: '補充発注へ移動',
+    loadSubmittedFailed: '発注済みの補充注文を読み込めませんでした。',
     table: {
       orderNumber: '注文番号',
       orderId: '注文ID',
@@ -125,8 +131,44 @@ export default {
       totalValue: '合計金額',
       status: 'ステータス',
       expectedDelivery: '予定配達日',
-      actualDelivery: '実際の配達日'
+      actualDelivery: '実際の配達日',
+      submittedDate: '発注日',
+      leadTime: 'リードタイム'
     }
+  },
+
+  // Restocking
+  restocking: {
+    title: '補充発注',
+    description: '予測される需要の伸びに基づき、予算内で補充の優先順位を決定します',
+    budget: '利用可能な予算',
+    budgetHint: 'スライダーを動かして予算を設定してください',
+    recommendedTotal: '推奨合計',
+    remainingBudget: '残り予算',
+    itemsToRestock: '補充品目',
+    longestLeadTime: '最長リードタイム',
+    leadTimeDays: '{days}日',
+    partial: '一部',
+    ofForecast: '/ 予測 {forecast}',
+    table: {
+      rank: '#',
+      sku: 'SKU',
+      item: '品目',
+      trend: 'トレンド',
+      growth: '伸び率',
+      quantity: '数量',
+      unitCost: '単価',
+      lineTotal: '小計',
+      leadTime: 'リードタイム',
+      supplier: 'サプライヤー'
+    },
+    placeOrder: '発注する',
+    placingOrder: '発注中...',
+    noItemsFit: 'この予算に収まる品目はありません。予算を増やすと推奨が表示されます。',
+    orderSuccess: '注文 {orderNumber} を発注しました。配達予定日: {date}。',
+    viewInOrders: '注文を表示',
+    loadFailed: '補充の推奨を読み込めませんでした',
+    submitFailed: '補充発注を送信できませんでした'
   },
 
   // Finance/Spending
@@ -206,7 +248,8 @@ export default {
     backordered: 'バックオーダー',
     inStock: '在庫あり',
     lowStock: '在庫僅少',
-    adequate: '適量'
+    adequate: '適量',
+    submitted: '発注済み'
   },
 
   // Trends

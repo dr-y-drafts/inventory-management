@@ -35,5 +35,11 @@ recent_transactions = load_json_file('transactions.json')
 # Load purchase orders
 purchase_orders = load_json_file('purchase_orders.json')
 
+# Restocking orders submitted from the Restocking tab.
+# This is intentionally the one mutable in-memory store: POST /api/restocking/orders
+# appends to it. It is kept separate from `orders` so the seeded mock orders (and the
+# dashboard/report totals derived from them) never change. Contents reset on restart.
+restock_orders = []
+
 # All data is now loaded from JSON files in the data/ directory
 # This allows for easier maintenance and updates of the sample data
