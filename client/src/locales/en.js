@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -112,6 +113,11 @@ export default {
     onTimeDelivery: 'On-Time Delivery',
     itemsCount: '{count} items',
     quantity: 'Qty',
+    submittedOrders: 'Submitted Orders',
+    submittedOrdersNote: 'Restocking orders placed from the Restocking tab. Filters do not apply.',
+    noSubmittedOrders: 'No restocking orders have been submitted yet.',
+    goToRestocking: 'Go to Restocking',
+    loadSubmittedFailed: 'Failed to load submitted orders.',
     table: {
       orderNumber: 'Order Number',
       orderId: 'Order ID',
@@ -125,8 +131,44 @@ export default {
       totalValue: 'Total Value',
       status: 'Status',
       expectedDelivery: 'Expected Delivery',
-      actualDelivery: 'Actual Delivery'
+      actualDelivery: 'Actual Delivery',
+      submittedDate: 'Submitted',
+      leadTime: 'Lead Time'
     }
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Prioritize replenishment by forecasted demand growth within your budget',
+    budget: 'Available Budget',
+    budgetHint: 'Drag to set your available budget',
+    recommendedTotal: 'Recommended Total',
+    remainingBudget: 'Remaining Budget',
+    itemsToRestock: 'Items to Restock',
+    longestLeadTime: 'Longest Lead Time',
+    leadTimeDays: '{days} days',
+    partial: 'Partial',
+    ofForecast: 'of {forecast}',
+    table: {
+      rank: '#',
+      sku: 'SKU',
+      item: 'Item',
+      trend: 'Trend',
+      growth: 'Growth',
+      quantity: 'Quantity',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time',
+      supplier: 'Supplier'
+    },
+    placeOrder: 'Place Order',
+    placingOrder: 'Placing Order...',
+    noItemsFit: 'No items fit within this budget. Increase the budget to see recommendations.',
+    orderSuccess: 'Order {orderNumber} submitted. Expected delivery {date}.',
+    viewInOrders: 'View in Orders',
+    loadFailed: 'Failed to load restocking recommendations',
+    submitFailed: 'Failed to submit restocking order'
   },
 
   // Finance/Spending
@@ -206,7 +248,8 @@ export default {
     backordered: 'Backordered',
     inStock: 'In Stock',
     lowStock: 'Low Stock',
-    adequate: 'Adequate'
+    adequate: 'Adequate',
+    submitted: 'Submitted'
   },
 
   // Trends
