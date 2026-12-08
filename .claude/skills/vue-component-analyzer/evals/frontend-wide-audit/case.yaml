@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: frontend-wide-audit
+expected_outcome: |
+  A prioritized, evidence-backed list across the whole frontend covering the main real issues (missing PurchaseOrderModal import, composables called inside helpers, filter functions called from templates, eager route imports, duplicated modal shell, formatDate copies) with no repository files changed.
